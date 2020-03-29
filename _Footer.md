@@ -1,2 +1,2 @@
-adon-api-handshake by: Adonis Lee Villamor
+node-swish-protocol by: Adonis Lee Villamor
 License: MIT
