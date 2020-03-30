@@ -55,6 +55,9 @@ Encrypts the data with AES and then encrypts the AES keys with RSA and returns a
 * rsaPub (string) - the RSA public string to use for encryption
 
 ## hybridDecrypt
+Decrypts the hybrid encrypted data
+
+### Parameters
 * body (SwishBody) - The payload to decrypt
 * keys (SwishKeys) - The SwishKeys that contain information on how to decrypt the data and the next public in the chain
 * privateKey (string) - the next private key for decryption in the chain
