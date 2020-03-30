@@ -8,18 +8,21 @@
 * SwishKeys - defines the structure of the Swish key set passed between transmissions
   * swishIV (string) - the encrypted initialization vector to be used for the AES encryption/decryption
   * swishKey (string) - the encrypted AES key to be used for the AES encryption/decryption
-  * swishNextPublic(string) - the encrypted public key to be used for the next request/response
+  * swishNextPublic (string) - the encrypted public key to be used for the next request/response
 * SwishHeaders - defines the structure of the Swish headers that is passed between client browser and the server. this extends the interface SwishKeys and thus contains all its properties
   * swishAction (string) - defines the action being rendered
   * swishSessionId (string) - the session identifier used by a server implementing swish to identify user session
 * SwishBody - defines the structure of a swish body message
-  * enc_body (string or undefined) - this is the encrypted payload content in base64 format
+  * enc_body (string) - this is the encrypted payload content in base64 format
   * is_json (boolean) - indicates if the payload is originally a JSON object
-* HybridEncryptResult - Defines the response object of the hybridEncryption process
+* HybridEncryptResult - Defines the response object of the hybrid encryption process
   * createdDate (number) - defines the timestamp the new swish encryptions are generated
   * body (SwishBody) - The encrypted data 
   * keys (SwishKeys) - The generated swish keys
   * nextPrivate (string) - The next private key to be used
+* HybridDecryptResult- Defines the response object of the hybrid decryption process
+  * data (Buffer) - The decrypted buffer value of the data
+  * nextPublic(string) - The next private key to be used
 
 # Functions
 ## createAESEncryptionKey
@@ -55,7 +58,7 @@ Encrypts the data with AES and then encrypts the AES keys with RSA and returns a
 * rsaPub (string) - the RSA public string to use for encryption
 
 ## hybridDecrypt
-Decrypts the hybrid encrypted data
+Decrypts the hybrid encrypted data and returns the HybridDecryptResult
 
 ### Parameters
 * body (SwishBody) - The payload to decrypt
