@@ -41,20 +41,20 @@ Applies AES Decryption to the base64+AES encrypted data using an AES key and iv 
 * isJson (boolean) - Indicates if it was originally a JSON object
 * aes (AESKeySet ) - The AES Key Set which contains the key and initialization vector values
 
-# createRSAEncrytptionKeys
+## createRSAEncrytptionKeys
 Creates a new RSAKeySet (public-private) key value pair
 
 ### Parameters
 * passphrase (string) - The special passphrase to use the decryption/private key
 
-# hybridEncrypt
+## hybridEncrypt
 Encrypts the data with AES and then encrypts the AES keys with RSA and returns a new HybridEncryptResult object.
 
 ### Parameters
 * data (BinaryLike | object) - The data to encrypt. If this is an object, returned 'isJson' will be set to true
 * rsaPub (string) - the RSA public string to use for encryption
 
-# hybridDecrypt
+## hybridDecrypt
 * body (SwishBody) - The payload to decrypt
 * keys (SwishKeys) - The SwishKeys that contain information on how to decrypt the data and the next public in the chain
 * privateKey (string) - the next private key for decryption in the chain
