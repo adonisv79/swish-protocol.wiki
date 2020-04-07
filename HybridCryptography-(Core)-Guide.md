@@ -15,6 +15,9 @@
 * SwishBody - defines the structure of a swish body message
   * enc_body (string) - this is the encrypted payload content in base64 format
   * is_json (boolean) - indicates if the payload is originally a JSON object
+* SwishPackage -Defines an ancapsulated object containing the swish header and body
+  * headers (SwishHeaders) - The Swish request header data
+  * body (SwishBody) - The Swish request body data
 * HybridEncryptResult - Defines the response object of the hybrid encryption process
   * createdDate (number) - defines the timestamp the new swish encryptions are generated
   * body (SwishBody) - The encrypted data 
