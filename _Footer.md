@@ -1,2 +1,3 @@
-node-swish-protocol by: Adonis Lee Villamor
+swish-protocol 
+Maintained by: Adonis Lee Villamor
 License: MIT
